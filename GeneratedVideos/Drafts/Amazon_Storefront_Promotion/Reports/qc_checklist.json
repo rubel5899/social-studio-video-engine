@@ -1,0 +1,130 @@
+{
+  "checked_at": "2026-11-24T03:07:51.939450",
+  "results": [
+    {
+      "check": "vertical: export exists",
+      "status": "PASS",
+      "detail": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Amazon_Storefront_Promotion_Vertical_001.mp4"
+    },
+    {
+      "check": "vertical: H.264 video",
+      "status": "PASS",
+      "detail": "h264"
+    },
+    {
+      "check": "vertical: AAC audio",
+      "status": "PASS",
+      "detail": "aac"
+    },
+    {
+      "check": "vertical: resolution 1080x1920",
+      "status": "PASS",
+      "detail": "1080x1920"
+    },
+    {
+      "check": "vertical: ~60s duration",
+      "status": "PASS",
+      "detail": "60.00s"
+    },
+    {
+      "check": "vertical: full decode",
+      "status": "PASS",
+      "detail": "1800 frames decoded, last PTS 59.97s"
+    },
+    {
+      "check": "vertical: end card visible at 0:58",
+      "status": "PASS",
+      "detail": "pixel std 41, mean 42"
+    },
+    {
+      "check": "vertical: all segments assembled",
+      "status": "PASS",
+      "detail": "13"
+    },
+    {
+      "check": "horizontal: export exists",
+      "status": "PASS",
+      "detail": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Amazon_Storefront_Promotion_Horizontal_001.mp4"
+    },
+    {
+      "check": "horizontal: H.264 video",
+      "status": "PASS",
+      "detail": "h264"
+    },
+    {
+      "check": "horizontal: AAC audio",
+      "status": "PASS",
+      "detail": "aac"
+    },
+    {
+      "check": "horizontal: resolution 1920x1080",
+      "status": "PASS",
+      "detail": "1920x1080"
+    },
+    {
+      "check": "horizontal: ~60s duration",
+      "status": "PASS",
+      "detail": "60.00s"
+    },
+    {
+      "check": "horizontal: full decode",
+      "status": "PASS",
+      "detail": "1800 frames decoded, last PTS 59.97s"
+    },
+    {
+      "check": "horizontal: end card visible at 0:58",
+      "status": "PASS",
+      "detail": "pixel std 57, mean 51"
+    },
+    {
+      "check": "horizontal: all segments assembled",
+      "status": "PASS",
+      "detail": "13"
+    },
+    {
+      "check": "12 B-roll scenes verified",
+      "status": "PASS",
+      "detail": "12 completed records"
+    },
+    {
+      "check": "each B-roll clip decoded to exact frame count",
+      "status": "PASS",
+      "detail": "a_kitchen_morning/vertical:121, a_kitchen_morning/horizontal:121, b_desk_gadgets/vertical:121, b_desk_gadgets/horizontal:121, c_food_plating/vertical:121, c_food_plating/horizontal:121, d_living_room/vertical:97, d_living_room/horizontal:97, e_coastal_road/vertical:97, e_coastal_road/horizontal:97, f_kitchen_shelf/vertical:97, f_kitchen_shelf/horizontal:97"
+    },
+    {
+      "check": "5 researched products with official images",
+      "status": "PASS",
+      "detail": "cosori_turboblaze_air_fryer, carote_21pc_cookware_set, stanley_quencher_h2o_40oz, bedsure_gentlesoft_throw, astroai_l7_tire_inflator"
+    },
+    {
+      "check": "disclosure in every caption set",
+      "status": "PASS",
+      "detail": "7 occurrences across captions/script/subtitles"
+    },
+    {
+      "check": "storefront URL in captions",
+      "status": "PASS",
+      "detail": "8 occurrences"
+    },
+    {
+      "check": "on-screen disclosure present in overlays",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "narration inside 60s timeline",
+      "status": "PASS",
+      "detail": "all 11 lines fit"
+    },
+    {
+      "check": "no narration overlaps",
+      "status": "PASS",
+      "detail": "clean"
+    },
+    {
+      "check": "no Final/Published copies created automatically",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

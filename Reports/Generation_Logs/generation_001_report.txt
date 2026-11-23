@@ -1,0 +1,11 @@
+SOCIAL STUDIO VIDEO ENGINE - GENERATION 001 REPORT
+Finished at: 2026-11-23T14:37:19.797327+00:00
+Engine status: completed
+Elapsed: 126.6 seconds
+Source file: D:\Comfy-Desktop\ComfyUI-Shared\output\video\Black_Luxury_SUV_Coastal_Sunset_00001_.mp4
+Verification: {"codec": "h264", "width": 832, "height": 480, "fps": 24.0, "container_frames": 33, "decoded_frames": 33, "duration_seconds": 1.375, "file_size_bytes": 401798}
+Saved draft: D:\SocialStudioAI\GeneratedVideos\Drafts\Black_Luxury_SUV_Coastal_Sunset_001.mp4
+Copied file re-verified: {"codec": "h264", "width": 832, "height": 480, "fps": 24.0, "container_frames": 33, "decoded_frames": 33, "duration_seconds": 1.375, "file_size_bytes": 401798}
+Settings sidecar: D:\SocialStudioAI\GeneratedVideos\Drafts\Black_Luxury_SUV_Coastal_Sunset_001.json
+Prompt library copy: D:\SocialStudioAI\Prompts\Black_Luxury_SUV_Coastal_Sunset_001.json
+RESULT: SUCCESS - playable MP4 organised in Drafts with metadata.

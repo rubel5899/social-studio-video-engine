@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Studio Video Engine</title>
+<style>
+  :root {
+    --bg: #0f1420; --panel: #1a2233; --panel2: #212c42; --text: #e8edf7;
+    --muted: #9aa7c0; --accent: #4f8cff; --good: #2fbf71; --bad: #e5534b;
+    --warn: #d9a441; --border: #2c3a57;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 18px 28px; background: var(--panel); border-bottom: 1px solid var(--border);
+           display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 20px; margin: 0; }
+  header h1 span { color: var(--accent); }
+  .pill { padding: 5px 12px; border-radius: 999px; font-size: 13px; background: var(--panel2); color: var(--muted); }
+  .pill.on { color: var(--good); }
+  .pill.off { color: var(--warn); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+  .card h2 { margin: 0 0 14px; font-size: 16px; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 5px; }
+  input[type=text], textarea, select {
+    width: 100%; background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 12px; font-size: 14px; font-family: inherit;
+  }
+  textarea { min-height: 130px; resize: vertical; line-height: 1.5; }
+  .row { display: flex; gap: 12px; }
+  .row > div { flex: 1; }
+  button { border: none; border-radius: 8px; padding: 11px 18px; font-size: 14px; font-weight: 600;
+           cursor: pointer; background: var(--panel2); color: var(--text); }
+  button.primary { background: var(--accent); color: #fff; width: 100%; margin-top: 16px; padding: 13px; font-size: 15px; }
+  button.good { background: var(--good); color: #fff; }
+  button.bad { background: var(--bad); color: #fff; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+  #progressWrap { margin-top: 16px; display: none; }
+  #progressBar { height: 12px; background: var(--panel2); border-radius: 6px; overflow: hidden; }
+  #progressFill { height: 100%; width: 0%; background: var(--accent); transition: width .5s; }
+  #stageText { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  #resultCard { display: none; }
+  video { width: 100%; border-radius: 8px; background: #000; margin-top: 10px; }
+  .actions { display: flex; gap: 10px; margin-top: 12px; }
+  .actions button { flex: 1; }
+  .lib { grid-column: 1 / -1; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  td a { color: var(--accent); text-decoration: none; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--panel2); color: var(--muted); }
+  .err { color: var(--bad); font-size: 13px; margin-top: 10px; white-space: pre-wrap; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+  .tabs button { padding: 7px 14px; font-size: 13px; }
+  .tabs button.active { background: var(--accent); color: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎬 Social Studio <span>Video Engine</span></h1>
+  <div>
+    <span id="enginePill" class="pill">checking engine…</span>
+    <button id="engineBtn" style="margin-left:8px">Start engine</button>
+  </div>
+</header>
+<main>
+  <section class="card">
+    <h2>1 · Describe your video</h2>
+    <label for="title">Video title (used for the file name)</label>
+    <input type="text" id="title" value="Black_Luxury_SUV_Coastal_Sunset" maxlength="80">
+    <label for="template">Template</label>
+    <select id="template">
+      <option value="wan22_5b" selected>Wan 2.2 5B — Cinematic realism (recommended)</option>
+    </select>
+    <label for="prompt">Your idea / advertising prompt (plain English)</label>
+    <textarea id="prompt">A highly realistic cinematic automotive commercial featuring a beautiful modern black luxury SUV driving along a scenic coastal highway at golden sunset. Smooth camera tracking alongside the vehicle, realistic reflections on the glossy paint, ocean and mountains in the background, natural sunlight, professional automotive advertising cinematography, photorealistic details and smooth natural motion.</textarea>
+    <div class="row">
+      <div>
+        <label for="quality">Quality</label>
+        <select id="quality">
+          <option value="480p" selected>480p — fast &amp; safe (recommended)</option>
+          <option value="720p">720p — sharper, slower, may exceed VRAM</option>
+        </select>
+      </div>
+      <div>
+        <label for="length">Duration</label>
+        <select id="length">
+          <option value="33" selected>~1.4 seconds (quick test)</option>
+          <option value="49">~2 seconds</option>
+          <option value="65">~2.7 seconds</option>
+          <option value="81">~3.4 seconds</option>
+          <option value="97">~4 seconds</option>
+          <option value="121">~5 seconds (longest)</option>
+        </select>
+      </div>
+    </div>
+    <div class="hint">Longer = more time and GPU memory. Your first video took ~2 minutes at 1.4 s / 480p. Keep this page open while generating.</div>
+    <button id="generateBtn" class="primary">▶ Generate video</button>
+    <div id="progressWrap">
+      <div id="progressBar"><div id="progressFill"></div></div>
+      <div id="stageText"></div>
+    </div>
+    <div id="genError" class="err"></div>
+  </section>
+
+  <section class="card" id="resultCard">
+    <h2>2 · Review the result</h2>
+    <div id="resultMeta" class="hint"></div>
+    <video id="resultVideo" controls loop playsinline></video>
+    <div class="actions">
+      <button id="approveBtn" class="good">✔ Approve → Final</button>
+      <button id="rejectBtn" class="bad">✘ Reject → Failed</button>
+    </div>
+    <div class="hint">Approving moves the file to <b>GeneratedVideos\Final</b>. Rejecting moves it to <b>GeneratedVideos\Failed</b>. The prompt &amp; settings are saved automatically next to the video.</div>
+    <div id="decideMsg" class="hint"></div>
+  </section>
+
+  <section class="card lib">
+    <h2>3 · Your video library</h2>
+    <div class="tabs">
+      <button data-folder="Drafts" class="active">Drafts</button>
+      <button data-folder="Final">Final</button>
+      <button data-folder="Failed">Failed</button>
+    </div>
+    <table>
+      <thead><tr><th>File</th><th>Size</th><th>Modified</th><th></th></tr></thead>
+      <tbody id="libBody"></tbody>
+    </table>
+    <div class="hint">Files live in D:\SocialStudioAI\GeneratedVideos — you can also open them straight from File Explorer.</div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let currentJob = null, currentVideoName = null, pollTimer = null, libFolder = "Drafts";
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || ("HTTP " + r.status));
+  return j;
+}
+
+async function refreshStatus() {
+  try {
+    const s = await api("/api/status");
+    const pill = $("enginePill");
+    pill.textContent = s.comfy_running ? "● engine running" : "● engine stopped";
+    pill.className = "pill " + (s.comfy_running ? "on" : "off");
+    $("engineBtn").textContent = s.comfy_running ? "Stop engine" : "Start engine";
+    $("engineBtn").dataset.running = s.comfy_running ? "1" : "";
+  } catch (e) { /* panel server reachable but status failed; leave as-is */ }
+}
+
+$("engineBtn").onclick = async () => {
+  $("engineBtn").disabled = true;
+  try {
+    const running = $("engineBtn").dataset.running === "1";
+    const r = await api(running ? "/api/stop-engine" : "/api/start-engine", { method: "POST" });
+    if (r.error) alert(r.error);
+  } catch (e) { alert(e.message); }
+  $("engineBtn").disabled = false;
+  refreshStatus();
+};
+
+$("generateBtn").onclick = async () => {
+  $("genError").textContent = "";
+  $("generateBtn").disabled = true;
+  $("resultCard").style.display = "none";
+  try {
+    const body = {
+      title: $("title").value, prompt: $("prompt").value,
+      quality: $("quality").value, length: parseInt($("length").value, 10)
+    };
+    const r = await api("/api/generate", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+    });
+    currentJob = r.job_id;
+    $("progressWrap").style.display = "block";
+    $("progressFill").style.width = "2%";
+    $("stageText").textContent = "Starting…";
+    pollTimer = setInterval(pollJob, 2000);
+  } catch (e) {
+    $("genError").textContent = e.message;
+    $("generateBtn").disabled = false;
+  }
+};
+
+async function pollJob() {
+  if (!currentJob) return;
+  try {
+    const j = await api("/api/job/" + currentJob);
+    const stageMap = {
+      "preparing": "Preparing…", "starting engine": "Starting the ComfyUI engine (up to 2 min)…",
+      "queuing": "Sending job to engine…", "generating": "Generating video on your GPU…",
+      "verifying": "Verifying the video file…", "done": "Done!"
+    };
+    let txt = stageMap[j.stage] || j.stage;
+    if (j.stage === "generating" && j.progress) {
+      const pct = Math.round(100 * j.progress.value / j.progress.max);
+      $("progressFill").style.width = Math.max(5, pct) + "%";
+      txt += " step " + j.progress.value + " of " + j.progress.max + " (" + pct + "%)";
+    }
+    $("stageText").textContent = txt;
+    if (j.status === "completed") {
+      clearInterval(pollTimer);
+      $("progressFill").style.width = "100%";
+      $("generateBtn").disabled = false;
+      currentVideoName = j.video.split("/").pop();
+      $("resultCard").style.display = "block";
+      $("resultMeta").textContent = j.video + " · " + (j.verification ? j.verification.width + "×" + j.verification.height + ", " + j.verification.decoded_frames + " frames verified" : "") + (j.elapsed_seconds ? " · " + Math.round(j.elapsed_seconds) + " s" : "");
+      $("resultVideo").src = "/videos/" + j.video;
+      $("decideMsg").textContent = "";
+      $("approveBtn").disabled = false; $("rejectBtn").disabled = false;
+      refreshLibrary(); refreshStatus();
+    } else if (j.status === "failed") {
+      clearInterval(pollTimer);
+      $("generateBtn").disabled = false;
+      $("genError").textContent = "Generation failed (" + j.stage + "): " + (j.error || "unknown error");
+      refreshStatus();
+    }
+  } catch (e) { /* transient; keep polling */ }
+}
+
+async function decide(action) {
+  if (!currentVideoName) return;
+  $("approveBtn").disabled = true; $("rejectBtn").disabled = true;
+  try {
+    const r = await api("/api/decide", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: currentVideoName, action })
+    });
+    $("decideMsg").textContent = "Moved to " + r.moved + " ✔";
+    refreshLibrary();
+  } catch (e) {
+    $("decideMsg").textContent = e.message;
+    $("approveBtn").disabled = false; $("rejectBtn").disabled = false;
+  }
+}
+$("approveBtn").onclick = () => decide("approve");
+$("rejectBtn").onclick = () => decide("reject");
+
+async function decideByName(name, action) {
+  try {
+    const r = await api("/api/decide", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, action })
+    });
+    if (name === currentVideoName) $("decideMsg").textContent = "Moved to " + r.moved + " ✔";
+    refreshLibrary();
+  } catch (e) { alert(e.message); }
+}
+
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active");
+  libFolder = b.dataset.folder;
+  refreshLibrary();
+});
+
+async function refreshLibrary() {
+  try {
+    const v = await api("/api/videos");
+    const rows = (v[libFolder] || []).map(f => {
+      const actions = libFolder === "Drafts"
+        ? " <button class='good' style='padding:4px 10px;font-size:12px' onclick=\"decideByName('" + f.name + "','approve')\">✔ Approve</button>" +
+          " <button class='bad' style='padding:4px 10px;font-size:12px' onclick=\"decideByName('" + f.name + "','reject')\">✘ Reject</button>"
+        : "";
+      return "<tr><td>" + f.name + "</td><td>" + (f.size_bytes / 1048576).toFixed(2) + " MB</td><td>" +
+        f.modified.replace("T", " ") + "</td><td><a href='/videos/" + libFolder + "/" + f.name +
+        "' target='_blank'>play</a>" + actions + "</td></tr>";
+    }).join("");
+    $("libBody").innerHTML = rows || "<tr><td colspan='4' style='color:var(--muted)'>No videos here yet.</td></tr>";
+  } catch (e) { /* ignore */ }
+}
+
+refreshStatus(); refreshLibrary();
+setInterval(refreshStatus, 15000);
+</script>
+</body>
+</html>

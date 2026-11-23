@@ -1,0 +1,446 @@
+[
+  {
+    "id": "a_kitchen_morning",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic slow camera glide through a bright modern kitchen at morning golden hour, fresh vegetables and fruits on a wooden counter, gentle steam rising from a ceramic cup, warm sunlight through a window, shallow depth of field, photorealistic premium commercial style, smooth natural motion, no text, no logos, no brand marks, no people Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261124,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "e221013a-caba-4727-bcbb-9d14262eca32",
+    "elapsed_seconds": 384.4,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 479254
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\a_kitchen_morning.mp4",
+    "generated_at": "2026-11-23T15:06:37.000440+00:00"
+  },
+  {
+    "id": "a_kitchen_morning",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic slow camera glide through a bright modern kitchen at morning golden hour, fresh vegetables and fruits on a wooden counter, gentle steam rising from a ceramic cup, warm sunlight through a window, shallow depth of field, photorealistic premium commercial style, smooth natural motion, no text, no logos, no brand marks, no people Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261125,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "95de1048-9a24-472f-ae3e-6d420435e81a",
+    "elapsed_seconds": 360.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 485467
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\a_kitchen_morning.mp4",
+    "generated_at": "2026-11-23T15:12:37.315775+00:00"
+  },
+  {
+    "id": "b_desk_gadgets",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic slow overhead pan across a tidy modern desk with clever everyday gadgets, a notebook, wireless earbuds case, small warm lamp and a plant, soft natural daylight, minimalist premium lifestyle commercial style, photorealistic, smooth motion, no text, no logos, no brand marks, no people Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261224,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "50f64b8e-4000-499d-a88a-981992a3e68e",
+    "elapsed_seconds": 354.4,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 334624
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\b_desk_gadgets.mp4",
+    "generated_at": "2026-11-23T15:18:31.699161+00:00"
+  },
+  {
+    "id": "b_desk_gadgets",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic slow overhead pan across a tidy modern desk with clever everyday gadgets, a notebook, wireless earbuds case, small warm lamp and a plant, soft natural daylight, minimalist premium lifestyle commercial style, photorealistic, smooth motion, no text, no logos, no brand marks, no people Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261225,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "3e0200ea-72ab-4a56-9e6d-901e58d72d95",
+    "elapsed_seconds": 354.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 560732
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\b_desk_gadgets.mp4",
+    "generated_at": "2026-11-23T15:24:26.022317+00:00"
+  },
+  {
+    "id": "c_food_plating",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic close-up of hands placing golden crispy roasted food onto a white plate in a warm cozy kitchen, gentle steam, soft evening light, appetizing premium food commercial style, photorealistic, smooth natural motion, no faces, no text, no logos, no brand marks Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261324,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "62922e77-8ffb-4c9e-a4fb-11d88f95d190",
+    "elapsed_seconds": 354.3,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 1090057
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\c_food_plating.mp4",
+    "generated_at": "2026-11-23T15:30:20.368625+00:00"
+  },
+  {
+    "id": "c_food_plating",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic close-up of hands placing golden crispy roasted food onto a white plate in a warm cozy kitchen, gentle steam, soft evening light, appetizing premium food commercial style, photorealistic, smooth natural motion, no faces, no text, no logos, no brand marks Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 121,
+    "fps": 24,
+    "seed": 20261325,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "cc328e97-25df-4f6b-b55c-90603974e0e5",
+    "elapsed_seconds": 354.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 121,
+      "ok": true,
+      "file_size_bytes": 869574
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\c_food_plating.mp4",
+    "generated_at": "2026-11-23T15:36:14.715756+00:00"
+  },
+  {
+    "id": "d_living_room",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic slow dolly across a cozy modern living room in warm evening light, a soft cream throw blanket draped on a sofa, glowing table lamp, green plants, inviting comfortable home atmosphere, photorealistic premium interior commercial style, smooth motion, no people, no text, no logos Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261424,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "8c61e644-fd0f-437c-91ee-66c496c3c0a0",
+    "elapsed_seconds": 271.1,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 340900
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\d_living_room.mp4",
+    "generated_at": "2026-11-23T15:40:45.770850+00:00"
+  },
+  {
+    "id": "d_living_room",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic slow dolly across a cozy modern living room in warm evening light, a soft cream throw blanket draped on a sofa, glowing table lamp, green plants, inviting comfortable home atmosphere, photorealistic premium interior commercial style, smooth motion, no people, no text, no logos Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261425,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "9edb7413-e866-4aee-9adf-2f5fcdc1cc16",
+    "elapsed_seconds": 270.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 671393
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\d_living_room.mp4",
+    "generated_at": "2026-11-23T15:45:16.057448+00:00"
+  },
+  {
+    "id": "e_coastal_road",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic smooth tracking shot along a scenic coastal road at golden hour, ocean sparkling beside the road, gentle curves, premium lifestyle travel commercial feel, photorealistic, stable smooth camera motion, no text, no logos, no readable signs Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261524,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "7252cea8-7691-4e7e-8b1d-8ea8e99aba23",
+    "elapsed_seconds": 271.3,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 871966
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\e_coastal_road.mp4",
+    "generated_at": "2026-11-23T15:49:47.329118+00:00"
+  },
+  {
+    "id": "e_coastal_road",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic smooth tracking shot along a scenic coastal road at golden hour, ocean sparkling beside the road, gentle curves, premium lifestyle travel commercial feel, photorealistic, stable smooth camera motion, no text, no logos, no readable signs Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261525,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "8bfe0d8e-f42a-46e7-a5b0-3ac4b3226d2f",
+    "elapsed_seconds": 270.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 1263161
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\e_coastal_road.mp4",
+    "generated_at": "2026-11-23T15:54:17.603044+00:00"
+  },
+  {
+    "id": "f_kitchen_shelf",
+    "orient": "vertical",
+    "status": "completed",
+    "prompt": "Cinematic macro shot of hands neatly organizing a tidy kitchen shelf with glass jars and simple containers, soft daylight, satisfying calm home organization moment, photorealistic premium lifestyle commercial style, smooth motion, no faces, no text, no logos, no brand marks Vertical 9:16 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 480,
+    "height": 832,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261624,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "2c900b92-2867-48fa-a54d-2862d46b0e0a",
+    "elapsed_seconds": 270.3,
+    "verification": {
+      "width": 480,
+      "height": 832,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 787698
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Vertical\\f_kitchen_shelf.mp4",
+    "generated_at": "2026-11-23T15:58:47.892831+00:00"
+  },
+  {
+    "id": "f_kitchen_shelf",
+    "orient": "horizontal",
+    "status": "completed",
+    "prompt": "Cinematic macro shot of hands neatly organizing a tidy kitchen shelf with glass jars and simple containers, soft daylight, satisfying calm home organization moment, photorealistic premium lifestyle commercial style, smooth motion, no faces, no text, no logos, no brand marks Wide 16:9 composition.",
+    "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+    "width": 832,
+    "height": 480,
+    "frames": 97,
+    "fps": 24,
+    "seed": 20261625,
+    "sampler": {
+      "steps": 20,
+      "cfg": 5,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "shift": 8,
+      "fps": 24,
+      "seed_base": 20261124
+    },
+    "models": {
+      "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+      "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "vae": "wan2.2_vae.safetensors"
+    },
+    "prompt_id": "296aca0d-607c-4f05-a051-0d5e78ba6aeb",
+    "elapsed_seconds": 270.3,
+    "verification": {
+      "width": 832,
+      "height": 480,
+      "decoded_frames": 97,
+      "ok": true,
+      "file_size_bytes": 631553
+    },
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Assets\\Broll_Horizontal\\f_kitchen_shelf.mp4",
+    "generated_at": "2026-11-23T16:03:18.145537+00:00"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "campaign": "Discover Something Worth Having - Amazon Storefront Promotion",
+  "storefront_url": "https://www.amazon.com/shop/thedarkangel2",
+  "storefront_display_name": "Rubel's Amazon Page",
+  "storefront_tagline": "Discover Better Everyday Finds - a curated collection of practical picks for the kitchen, desk and home.",
+  "researched_at": "2026-11-24",
+  "research_method": "Live browser session of the storefront's featured 'Black Friday deals' carousel; product titles and ASINs read directly from the page; official product images downloaded from Amazon's public image CDN.",
+  "price_policy": "Carousel prices were visible but are time-limited Black Friday deals and were NOT verified per-product. No prices, ratings, discounts or commission rates are used in the advertisement.",
+  "claim_policy": "All stated benefits come verbatim from the product listing titles. No invented specifications, no 'bestseller'/'trending' claims, no reviews.",
+  "selected_products": [
+    {
+      "order": 1,
+      "slug": "cosori_turboblaze_air_fryer",
+      "asin": "B0C33CHG99",
+      "url": "https://www.amazon.com/dp/B0C33CHG99",
+      "listing_title": "Cosori TurboBlaze Air Fryer, 9-in-1, 6 Qt, PFAS-Free Ceramic Coating | 90-450F, 5 Fan Speeds, Air Fry, Roast, Broil, Frozen, Bake, Dry, Proof, 95% Less Oil, Safety Lock, Dishwasher safe",
+      "category": "Kitchen appliance",
+      "verified_benefits": ["9-in-1 multifunction, 6 Qt capacity", "PFAS-free ceramic coating"],
+      "image_file": "Assets/ProductImages/cosori_turboblaze_air_fryer.jpg",
+      "image_source": "https://m.media-amazon.com/images/I/8126AwSQZBL._AC_SL1500_.jpg"
+    },
+    {
+      "order": 2,
+      "slug": "carote_21pc_cookware_set",
+      "asin": "B0F7M3LVN8",
+      "url": "https://www.amazon.com/dp/B0F7M3LVN8",
+      "listing_title": "CAROTE 21pcs Pots and Pans Set Non Stick, Detachable Handle Cookware, Black | Induction Compatible, Dishwasher & Oven Safe, Kitchen Organization, Cooking Set for Camping/RV/Traveling",
+      "category": "Kitchen / cookware",
+      "verified_benefits": ["Detachable handles for compact storage", "Induction compatible, dishwasher & oven safe"],
+      "image_file": "Assets/ProductImages/carote_21pc_cookware_set.jpg",
+      "image_source": "https://m.media-amazon.com/images/I/81QDn2BzpXL._AC_SL1500_.jpg"
+    },
+    {
+      "order": 3,
+      "slug": "stanley_quencher_h2o_40oz",
+      "asin": "B0CP9Z1S51",
+      "url": "https://www.amazon.com/dp/B0CP9Z1S51",
+      "listing_title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+      "category": "Everyday lifestyle / drinkware",
+      "verified_benefits": ["Insulated stainless steel, 40 oz", "Handle, straw and cup-holder compatible"],
+      "image_file": "Assets/ProductImages/stanley_quencher_h2o_40oz.jpg",
+      "image_source": "https://m.media-amazon.com/images/I/51M9tu3lpIL._AC_SL1500_.jpg"
+    },
+    {
+      "order": 4,
+      "slug": "bedsure_gentlesoft_throw",
+      "asin": "B0BPLB81LX",
+      "url": "https://www.amazon.com/dp/B0BPLB81LX",
+      "listing_title": "Bedsure GentleSoft White Throw Blanket for Couch - Cozy Fleece Blanket, Christmas Birthday Gifts for Women Mom Her Girls",
+      "category": "Home comfort",
+      "verified_benefits": ["Cozy fleece throw for couch", "GentleSoft softness (listing name)"],
+      "image_file": "Assets/ProductImages/bedsure_gentlesoft_throw.jpg",
+      "image_source": "https://m.media-amazon.com/images/I/71lQ6usyNEL._AC_SL1500_.jpg"
+    },
+    {
+      "order": 5,
+      "slug": "astroai_l7_tire_inflator",
+      "asin": "B0CS3B7MD8",
+      "url": "https://www.amazon.com/dp/B0CS3B7MD8",
+      "listing_title": "AstroAI L7 Tire Inflator Portable Air Compressor, 150 PSI Cordless Bike Pump | For Car Tires, Bikes, Motorcycles and Balls; Auto Shut-off, Digital Display Pressure Gauge, Fast Inflation",
+      "category": "Clever gadget / automotive",
+      "verified_benefits": ["Cordless, up to 150 PSI", "Auto shut-off with digital pressure gauge"],
+      "image_file": "Assets/ProductImages/astroai_l7_tire_inflator.jpg",
+      "image_source": "https://m.media-amazon.com/images/I/71E8Cc-0ctL._AC_SL1500_.jpg"
+    }
+  ],
+  "other_storefront_products_observed": [
+    {"asin": "B0B2RM68G2", "title": "BIODANCE Bio-Collagen Real Deep Mask (4ea)"},
+    {"asin": "B0CBLY5GWQ", "title": "RAYMYLO Insulated Water Bottle 40 oz"},
+    {"asin": "B0GL17JVGJ", "title": "POWCAN 64 oz Insulated Water Bottle"},
+    {"asin": "B09QYD5QMX", "title": "Kipika Heavy Duty Wall Mounted Pull Up Bar"},
+    {"asin": "B09V7Z4TJG", "title": "medicube Toner Pads Zero Pore Pad 2.0"},
+    {"asin": "B081JHTPKP", "title": "Mise En Scene Perfect Serum Original"},
+    {"asin": "B0GD6R7CFJ", "title": "BIODANCE Hydrogel Eye Patches (60 Count)"},
+    {"asin": "B0GVVJZDQV", "title": "Cuisinart Air Fryer Toaster Oven Combo TOA-55"},
+    {"asin": "B0FXH5LHN8", "title": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum SPF 50"},
+    {"asin": "B0C69HB8PM", "title": "USB-C Fast Charger 2-Pack for iPhone"},
+    {"asin": "B0D4215HCX", "title": "LISEN Retractable Car Charger 84W USB C"}
+  ],
+  "storefront_idea_lists_observed": [
+    "Useful Everyday Products", "Best Kitchen Finds", "Technology Worth Discovering",
+    "Kitchen Gadgets That Make Prep Faster (106 items)", "Desk Setup Upgrades (119 items)",
+    "Small Home Upgrades (76 items)", "Everyday Household Essentials (323 items)",
+    "Sports & Outdoors Essentials (53 items)", "Beauty & Personal Care Essentials (40 items)"
+  ],
+  "asset_licensing_note": "Product images are the official listing images displayed on the influencer's own Amazon storefront, used to promote those same products through the Amazon Influencer/Associates programme. No third-party creator photos or videos are used. AI-generated B-roll contains no branded products, logos or real people."
+}

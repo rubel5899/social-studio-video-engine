@@ -1,0 +1,31 @@
+{
+  "title": "Black_Luxury_SUV_Coastal_Sunset",
+  "project": "Social Studio Video Engine",
+  "model": "wan2.2_ti2v_5B_fp16.safetensors",
+  "text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+  "vae": "wan2.2_vae.safetensors",
+  "prompt": "A highly realistic cinematic automotive commercial featuring a beautiful modern black luxury SUV driving along a scenic coastal highway at golden sunset. Smooth camera tracking alongside the vehicle, realistic reflections on the glossy paint, ocean and mountains in the background, natural sunlight, professional automotive advertising cinematography, photorealistic details and smooth natural motion.",
+  "negative_prompt": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+  "width": 832,
+  "height": 480,
+  "length_frames": 33,
+  "fps": 24,
+  "steps": 20,
+  "cfg": 5,
+  "sampler": "uni_pc",
+  "scheduler": "simple",
+  "seed": 1795454065497,
+  "shift": 8,
+  "prompt_id": "b531decd-746f-4492-86b5-210f51ac5bd7",
+  "generated_at": "2026-11-23T17:15:54.802200+00:00",
+  "elapsed_seconds": 89.3,
+  "verification": {
+    "codec": "h264",
+    "width": 832,
+    "height": 480,
+    "fps": 24.0,
+    "decoded_frames": 33,
+    "file_size_bytes": 271407
+  },
+  "status": "draft - awaiting quality review and user approval"
+}

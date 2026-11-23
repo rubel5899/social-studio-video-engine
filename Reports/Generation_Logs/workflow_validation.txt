@@ -1,0 +1,57 @@
+SOCIAL STUDIO VIDEO ENGINE - WORKFLOW VALIDATION
+Server: http://127.0.0.1:8188
+
+[OK] node type available: CLIPLoader
+[OK] node type available: CLIPTextEncode
+[OK] node type available: CreateVideo
+[OK] node type available: KSampler
+[OK] node type available: ModelSamplingSD3
+[OK] node type available: SaveVideo
+[OK] node type available: UNETLoader
+[OK] node type available: VAEDecode
+[OK] node type available: VAELoader
+[OK] node type available: Wan22ImageToVideoLatent
+[OK] model recognised by UNETLoader: wan2.2_ti2v_5B_fp16.safetensors
+[OK] model recognised by CLIPLoader: umt5_xxl_fp8_e4m3fn_scaled.safetensors
+[OK] model recognised by VAELoader: wan2.2_vae.safetensors
+[OK] node 37 (UNETLoader).unet_name = 'wan2.2_ti2v_5B_fp16.safetensors'
+[OK] node 37 (UNETLoader).weight_dtype = 'default'
+[OK] node 38 (CLIPLoader).clip_name = 'umt5_xxl_fp8_e4m3fn_scaled.safetensors'
+[OK] node 38 (CLIPLoader).type = 'wan'
+[OK] node 38 (CLIPLoader).device = 'default'
+[OK] node 39 (VAELoader).vae_name = 'wan2.2_vae.safetensors'
+[OK] node 48 (ModelSamplingSD3).model <- 37:0 (MODEL)
+[OK] node 48 (ModelSamplingSD3).shift = 8
+[OK] node 6 (CLIPTextEncode).text = 'A highly realistic cinematic automotive commercial featuring'
+[OK] node 6 (CLIPTextEncode).clip <- 38:0 (CLIP)
+[OK] node 7 (CLIPTextEncode).text = '色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑'
+[OK] node 7 (CLIPTextEncode).clip <- 38:0 (CLIP)
+[OK] node 55 (Wan22ImageToVideoLatent).vae <- 39:0 (VAE)
+[OK] node 55 (Wan22ImageToVideoLatent).width = 832
+[OK] node 55 (Wan22ImageToVideoLatent).height = 480
+[OK] node 55 (Wan22ImageToVideoLatent).length = 33
+[OK] node 55 (Wan22ImageToVideoLatent).batch_size = 1
+[OK] node 3 (KSampler).model <- 48:0 (MODEL)
+[OK] node 3 (KSampler).positive <- 6:0 (CONDITIONING)
+[OK] node 3 (KSampler).negative <- 7:0 (CONDITIONING)
+[OK] node 3 (KSampler).latent_image <- 55:0 (LATENT)
+[OK] node 3 (KSampler).seed = 898471028164125
+[OK] node 3 (KSampler).steps = 20
+[OK] node 3 (KSampler).cfg = 5
+[OK] node 3 (KSampler).sampler_name = 'uni_pc'
+[OK] node 3 (KSampler).scheduler = 'simple'
+[OK] node 3 (KSampler).denoise = 1
+[OK] node 8 (VAEDecode).samples <- 3:0 (LATENT)
+[OK] node 8 (VAEDecode).vae <- 39:0 (VAE)
+[OK] node 57 (CreateVideo).images <- 8:0 (IMAGE)
+[OK] node 57 (CreateVideo).fps = 24
+[OK] node 57 (CreateVideo).bit_depth = 'auto'
+[OK] node 57 (CreateVideo).color_space = 'sRGB'
+[OK] node 57 (CreateVideo).chroma_subsampling = 'auto'
+[OK] node 57 (CreateVideo).codec = 'none'
+[OK] node 58 (SaveVideo).video <- 57:0 (VIDEO)
+[OK] node 58 (SaveVideo).filename_prefix = 'video/Black_Luxury_SUV_Coastal_Sunset'
+[OK] node 58 (SaveVideo).format = 'auto'
+[OK] node 58 (SaveVideo).codec = 'auto'
+
+RESULT: PASS - workflow is valid against installed ComfyUI 0.46.2

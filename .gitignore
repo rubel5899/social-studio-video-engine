@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------------------
+# Social Studio Video Engine — local-only runtime assets are NEVER committed.
+# ---------------------------------------------------------------------------
+
+# AI model weights and runtimes (stay on D:)
+Models/
+ComfyUI/
+
+# Generated media and campaign binaries (stay on D:)
+GeneratedVideos/**
+!GeneratedVideos/Drafts/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Scripts/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Reports/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Captions/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Subtitles/
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Scripts/**
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Reports/**
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Captions/**
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/Subtitles/**
+!GeneratedVideos/Drafts/Amazon_Storefront_Promotion/README.md
+
+Audio/
+Assets/
+Temp/
+Logs/
+
+# Binary media / model file types, wherever they appear
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.bin
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.zip
+*.7z
+*.exe
+*.dll
+*.pak
+*.pyc
+__pycache__/
+
+# Documentation screenshots are the one intentional binary exception
+!Guides/images/*.jpeg
+
+# Runtime and local configuration
+*.log
+config.local.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+credentials*.json
+token*.json
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

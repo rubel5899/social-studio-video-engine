@@ -1,0 +1,66 @@
+{
+  "_comment": "Reference template of the local paths and settings used by the current scripts. Copy to config.local.json (gitignored) and edit for another machine. Never put credentials here.",
+  "project_root": "D:\\SocialStudioAI",
+  "comfyui": {
+    "api_base": "http://127.0.0.1:8188",
+    "websocket": "ws://127.0.0.1:8188/ws",
+    "python": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\.venv\\Scripts\\python.exe",
+    "main": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\main.py",
+    "shared_input": "D:\\Comfy-Desktop\\ComfyUI-Shared\\input",
+    "shared_output": "D:\\Comfy-Desktop\\ComfyUI-Shared\\output",
+    "model_paths_yaml": "C:\\Users\\<user>\\AppData\\Roaming\\Comfy Desktop\\instance-model-paths\\inst-1795421402438.yaml",
+    "workflow_template": "Workflows/Templates/Wan22_5B_Template.json"
+  },
+  "engine": {
+    "panel_port": 8189,
+    "comfy_port": 8188,
+    "bind_host": "127.0.0.1",
+    "public_exposure": false
+  },
+  "models": {
+    "unet": "wan2.2_ti2v_5B_fp16.safetensors",
+    "clip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "vae": "wan2.2_vae.safetensors",
+    "kokoro_model": "D:\\SocialStudioAI\\Models\\kokoro\\kokoro-v1.0.onnx",
+    "kokoro_voices": "D:\\SocialStudioAI\\Models\\kokoro\\voices-v1.0.bin",
+    "kokoro_voice": "af_heart"
+  },
+  "generation_defaults": {
+    "resolution": "832x480",
+    "width": 832,
+    "height": 480,
+    "frames": 33,
+    "fps": 24,
+    "steps": 20,
+    "cfg": 5,
+    "sampler": "uni_pc",
+    "scheduler": "simple",
+    "shift": 8
+  },
+  "tools": {
+    "ffmpeg": "D:\\FFmpeg\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+    "ffprobe": "D:\\FFmpeg\\ffmpeg-9.0.2-essentials_build\\bin\\ffprobe.exe"
+  },
+  "folders": {
+    "drafts": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts",
+    "final": "D:\\SocialStudioAI\\GeneratedVideos\\Final",
+    "failed": "D:\\SocialStudioAI\\GeneratedVideos\\Failed",
+    "prompts": "D:\\SocialStudioAI\\Prompts",
+    "generation_logs": "D:\\SocialStudioAI\\Reports\\Generation_Logs"
+  },
+  "promo_pipeline": {
+    "campaign_example": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion",
+    "vertical": "1080x1920",
+    "horizontal": "1920x1080",
+    "output_fps": 30,
+    "duration_seconds": 60,
+    "never_overwrite_exports": true
+  },
+  "local_only": {
+    "inference_device": "NVIDIA GeForce RTX 3060",
+    "paid_cloud_services": false,
+    "paid_apis": false,
+    "paid_storage": false,
+    "publish_automatically": false
+  }
+}

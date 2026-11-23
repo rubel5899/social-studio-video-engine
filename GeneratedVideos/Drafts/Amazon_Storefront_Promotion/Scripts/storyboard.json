@@ -1,0 +1,261 @@
+{
+  "campaign": "Discover Something Worth Having",
+  "storefront_url": "https://www.amazon.com/shop/thedarkangel2",
+  "storefront_short": "amazon.com/shop/thedarkangel2",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "target_duration": 60.0,
+  "output_fps": 30,
+  "transition_seconds": 0.4,
+  "formats": {
+    "vertical": {
+      "width": 1080,
+      "height": 1920,
+      "broll_width": 480,
+      "broll_height": 832
+    },
+    "horizontal": {
+      "width": 1920,
+      "height": 1080,
+      "broll_width": 832,
+      "broll_height": 480
+    }
+  },
+  "voice": {
+    "engine": "kokoro-onnx",
+    "model": "D:/SocialStudioAI/Models/kokoro/kokoro-v1.0.onnx",
+    "voices": "D:/SocialStudioAI/Models/kokoro/voices-v1.0.bin",
+    "voice": "af_heart",
+    "speed": 1.0,
+    "lang": "en-us"
+  },
+  "sampler": {
+    "steps": 20,
+    "cfg": 5,
+    "sampler_name": "uni_pc",
+    "scheduler": "simple",
+    "shift": 8,
+    "fps": 24,
+    "seed_base": 20261124
+  },
+  "narration": [
+    {
+      "id": "n1",
+      "scene": "s1",
+      "start": 0.3,
+      "text": "Looking for something useful, clever, or worth adding to your everyday life?"
+    },
+    {
+      "id": "n2",
+      "scene": "s2",
+      "start": 5.4,
+      "text": "From clever gadgets to home essentials, there's always something interesting to discover. Here are a few finds worth a look."
+    },
+    {
+      "id": "n3a",
+      "scene": "s3",
+      "start": 15.2,
+      "text": "Cosori TurboBlaze. Nine cooking modes, P FAS free ceramic.",
+      "speed": 1.3
+    },
+    {
+      "id": "n3b",
+      "scene": "s3",
+      "start": 19.2,
+      "text": "Carote's twenty-one piece set. Handles detach, storage gets easy.",
+      "speed": 1.15
+    },
+    {
+      "id": "n3c",
+      "scene": "s3",
+      "start": 23.2,
+      "text": "The Stanley Quencher. Insulated, with a handle and straw.",
+      "speed": 1.15
+    },
+    {
+      "id": "n3d",
+      "scene": "s3",
+      "start": 27.2,
+      "text": "Bedsure's GentleSoft throw. Cozy evenings, made simple.",
+      "speed": 1.15
+    },
+    {
+      "id": "n3e",
+      "scene": "s3",
+      "start": 31.2,
+      "text": "Astro A I's cordless inflator. Set the pressure, it stops itself.",
+      "speed": 1.15
+    },
+    {
+      "id": "n4",
+      "scene": "s4",
+      "start": 35.4,
+      "text": "And these are just a few discoveries. My storefront is full of practical picks for your kitchen, desk, and home. Plenty more waiting to be explored."
+    },
+    {
+      "id": "n5",
+      "scene": "s5",
+      "start": 47.4,
+      "text": "Visit my Amazon storefront to explore more of my recommendations. You might find your next favourite discovery."
+    },
+    {
+      "id": "n6",
+      "scene": "s6",
+      "start": 57.0,
+      "text": "Discover something worth having.",
+      "speed": 1.3
+    },
+    {
+      "id": "n7",
+      "scene": "s6",
+      "start": 54.3,
+      "text": "As an Amazon Associate, I earn from qualifying purchases.",
+      "speed": 1.35
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "dur": 5.0,
+      "type": "broll",
+      "assets": [
+        "a_kitchen_morning"
+      ],
+      "overlay": {
+        "kind": "title",
+        "text": "DISCOVER SOMETHING WORTH HAVING"
+      }
+    },
+    {
+      "id": "s2",
+      "start": 5.0,
+      "dur": 10.0,
+      "type": "broll",
+      "assets": [
+        "b_desk_gadgets",
+        "c_food_plating"
+      ],
+      "overlay": null
+    },
+    {
+      "id": "s3",
+      "start": 15.0,
+      "dur": 20.0,
+      "type": "products",
+      "items": [
+        {
+          "slug": "cosori_turboblaze_air_fryer",
+          "name": "COSORI TurboBlaze Air Fryer",
+          "benefit": "9-in-1  ·  PFAS-free ceramic coating",
+          "dur": 4.0
+        },
+        {
+          "slug": "carote_21pc_cookware_set",
+          "name": "CAROTE 21-Piece Cookware Set",
+          "benefit": "Detachable handles  ·  induction ready",
+          "dur": 4.0
+        },
+        {
+          "slug": "stanley_quencher_h2o_40oz",
+          "name": "STANLEY Quencher H2.0  ·  40 oz",
+          "benefit": "Insulated  ·  handle + straw  ·  cup-holder fit",
+          "dur": 4.0
+        },
+        {
+          "slug": "bedsure_gentlesoft_throw",
+          "name": "BEDSURE GentleSoft Throw",
+          "benefit": "Cozy fleece for your couch",
+          "dur": 4.0
+        },
+        {
+          "slug": "astroai_l7_tire_inflator",
+          "name": "AstroAI L7 Tire Inflator",
+          "benefit": "Cordless  ·  150 PSI  ·  auto shut-off",
+          "dur": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 35.0,
+      "dur": 12.0,
+      "type": "broll",
+      "assets": [
+        "d_living_room",
+        "e_coastal_road",
+        "f_kitchen_shelf"
+      ],
+      "overlay": {
+        "kind": "chips",
+        "text": [
+          "Kitchen Finds",
+          "Desk Upgrades",
+          "Home Essentials",
+          "Everyday Tech"
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "start": 47.0,
+      "dur": 9.0,
+      "type": "storefront",
+      "overlay": {
+        "kind": "cta",
+        "text": "EXPLORE MY AMAZON STOREFRONT",
+        "url": "amazon.com/shop/thedarkangel2"
+      }
+    },
+    {
+      "id": "s6",
+      "start": 56.0,
+      "dur": 4.0,
+      "type": "endcard",
+      "overlay": {
+        "kind": "endcard",
+        "url": "amazon.com/shop/thedarkangel2",
+        "tagline": "Explore my recommended products",
+        "disclosure": "As an Amazon Associate I earn from qualifying purchases."
+      }
+    }
+  ],
+  "broll": [
+    {
+      "id": "a_kitchen_morning",
+      "frames": 121,
+      "prompt": "Cinematic slow camera glide through a bright modern kitchen at morning golden hour, fresh vegetables and fruits on a wooden counter, gentle steam rising from a ceramic cup, warm sunlight through a window, shallow depth of field, photorealistic premium commercial style, smooth natural motion, no text, no logos, no brand marks, no people"
+    },
+    {
+      "id": "b_desk_gadgets",
+      "frames": 121,
+      "prompt": "Cinematic slow overhead pan across a tidy modern desk with clever everyday gadgets, a notebook, wireless earbuds case, small warm lamp and a plant, soft natural daylight, minimalist premium lifestyle commercial style, photorealistic, smooth motion, no text, no logos, no brand marks, no people"
+    },
+    {
+      "id": "c_food_plating",
+      "frames": 121,
+      "prompt": "Cinematic close-up of hands placing golden crispy roasted food onto a white plate in a warm cozy kitchen, gentle steam, soft evening light, appetizing premium food commercial style, photorealistic, smooth natural motion, no faces, no text, no logos, no brand marks"
+    },
+    {
+      "id": "d_living_room",
+      "frames": 97,
+      "prompt": "Cinematic slow dolly across a cozy modern living room in warm evening light, a soft cream throw blanket draped on a sofa, glowing table lamp, green plants, inviting comfortable home atmosphere, photorealistic premium interior commercial style, smooth motion, no people, no text, no logos"
+    },
+    {
+      "id": "e_coastal_road",
+      "frames": 97,
+      "prompt": "Cinematic smooth tracking shot along a scenic coastal road at golden hour, ocean sparkling beside the road, gentle curves, premium lifestyle travel commercial feel, photorealistic, stable smooth camera motion, no text, no logos, no readable signs"
+    },
+    {
+      "id": "f_kitchen_shelf",
+      "frames": 97,
+      "prompt": "Cinematic macro shot of hands neatly organizing a tidy kitchen shelf with glass jars and simple containers, soft daylight, satisfying calm home organization moment, photorealistic premium lifestyle commercial style, smooth motion, no faces, no text, no logos, no brand marks"
+    }
+  ],
+  "music": {
+    "source": null,
+    "licence": null,
+    "target_lufs_under_voice": -26,
+    "fallback": "locally synthesized ambient bed"
+  },
+  "products_research": "Reports/product_research.json"
+}

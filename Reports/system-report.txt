@@ -1,0 +1,9 @@
+﻿SOCIAL STUDIO VIDEO ENGINE - SYSTEM REPORT
+Date: 11/23/2026 18:52:36
+Computer: WIN-11-2021
+RAM: 31.93 GB
+D Drive Free: 79.63 GB
+
+NVIDIA GPU INFORMATION:
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 3060, 12288 MiB, 621.14

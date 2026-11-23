@@ -1,0 +1,92 @@
+{
+  "vertical": {
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Amazon_Storefront_Promotion_Vertical_001.mp4",
+    "size_bytes": 24258967,
+    "resolution": "1080x1920",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "nb_frames": "1800"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "2814"
+        }
+      ],
+      "format": {
+        "duration": "60.000000"
+      }
+    },
+    "segments": [
+      "s1",
+      "s2a",
+      "s2b",
+      "s3_1",
+      "s3_2",
+      "s3_3",
+      "s3_4",
+      "s3_5",
+      "s4a",
+      "s4b",
+      "s4c",
+      "s5",
+      "s6"
+    ]
+  },
+  "horizontal": {
+    "file": "D:\\SocialStudioAI\\GeneratedVideos\\Drafts\\Amazon_Storefront_Promotion\\Amazon_Storefront_Promotion_Horizontal_001.mp4",
+    "size_bytes": 28024333,
+    "resolution": "1920x1080",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1",
+          "nb_frames": "1800"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "2814"
+        }
+      ],
+      "format": {
+        "duration": "60.000000"
+      }
+    },
+    "segments": [
+      "s1",
+      "s2a",
+      "s2b",
+      "s3_1",
+      "s3_2",
+      "s3_3",
+      "s3_4",
+      "s3_5",
+      "s4a",
+      "s4b",
+      "s4c",
+      "s5",
+      "s6"
+    ]
+  }
+}
