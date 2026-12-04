@@ -32,14 +32,18 @@ class MainActivity : AppCompatActivity() {
     private fun check() {
         val url = baseUrl()
         prefs.edit().putString("url", url).apply()
-        b.statusText.text = "Connecting to $url ?"
+        b.statusText.text = "Connecting to $url ..."
         lifecycleScope.launch {
             val status = withContext(Dispatchers.IO) { getJson("$url/api/status") }
             val videos = withContext(Dispatchers.IO) { getJson("$url/api/videos") }
-            b.statusText.text = status.fold({ "Connected
-$it" }, { "Connection failed: ${it.message}
-Check server URL, Wi-Fi, and that Social Studio is running." })
-            b.videosText.text = videos.fold({ formatVideos(it) }, { "Could not load videos: ${it.message}" })
+            b.statusText.text = status.fold(
+                onSuccess = { "Connected\n$it" },
+                onFailure = { "Connection failed: ${it.message}\nCheck server URL, Wi-Fi, and that Social Studio is running." }
+            )
+            b.videosText.text = videos.fold(
+                onSuccess = { formatVideos(it) },
+                onFailure = { "Could not load videos: ${it.message}" }
+            )
         }
     }
 
@@ -54,7 +58,7 @@ Check server URL, Wi-Fi, and that Social Studio is running." })
 
     private fun formatVideos(o: JSONObject): String = buildString {
         appendLine("Videos / Jobs")
-        for (key in listOf("Drafts","Final","Failed")) {
+        for (key in listOf("Drafts", "Final", "Failed")) {
             val arr = o.optJSONArray(key) ?: continue
             appendLine("$key: ${arr.length()}")
             for (i in 0 until minOf(arr.length(), 5)) {
