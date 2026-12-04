@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@color/bg">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Social Studio Companion" android:textColor="@color/text" android:textSize="26sp" android:textStyle="bold"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Connect to your existing Social Studio server" android:textColor="@color/muted" android:paddingBottom="12dp"/>
+  <EditText android:id="@+id/serverUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/server_hint" android:textColor="@color/text" android:textColorHint="@color/muted" android:inputType="textUri"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+    <Button android:id="@+id/checkBtn" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/save_connect"/>
+    <Button android:id="@+id/refreshBtn" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/refresh"/>
+  </LinearLayout>
+  <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text" android:background="@color/card" android:padding="12dp" android:layout_marginTop="8dp" android:text="Not connected"/>
+  <TextView android:id="@+id/videosText" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:textColor="@color/muted" android:paddingTop="12dp" android:text="Videos/jobs will appear here after connecting."/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/limitations" android:textColor="@color/muted" android:paddingTop="8dp"/>
+</LinearLayout>
