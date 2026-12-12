@@ -11,6 +11,7 @@ Folders used (all under D:\SocialStudioAI):
 """
 import asyncio
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -22,15 +23,21 @@ from pathlib import Path
 import aiohttp
 from aiohttp import web
 
-ROOT = Path(r"D:\SocialStudioAI")
-COMFY_BASE = "http://127.0.0.1:8188"
-COMFY_WS = "ws://127.0.0.1:8188/ws"
-COMFY_PY = Path(r"D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Scripts\python.exe")
-COMFY_MAIN = Path(r"D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\main.py")
+def _env_path(name, default):
+    v = os.environ.get(name, "").strip()
+    return Path(v) if v else Path(default)
+
+
+_FROZEN_DIR = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else None
+ROOT = _env_path("SSVE_ROOT", (_FROZEN_DIR / "SocialStudioAI") if _FROZEN_DIR else r"D:\SocialStudioAI")
+COMFY_BASE = os.environ.get("SSVE_COMFY_BASE", "http://127.0.0.1:8188")
+COMFY_WS = os.environ.get("SSVE_COMFY_WS", "ws://127.0.0.1:8188/ws")
+COMFY_PY = _env_path("SSVE_COMFY_PY", r"D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Scripts\python.exe")
+COMFY_MAIN = _env_path("SSVE_COMFY_MAIN", r"D:\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\main.py")
 COMFY_DIR = COMFY_MAIN.parent
-MODEL_PATHS_YAML = Path.home() / "AppData/Roaming/Comfy Desktop/instance-model-paths/inst-1795421402438.yaml"
-SHARED_INPUT = Path(r"D:\Comfy-Desktop\ComfyUI-Shared\input")
-SHARED_OUTPUT = Path(r"D:\Comfy-Desktop\ComfyUI-Shared\output")
+MODEL_PATHS_YAML = Path(os.environ.get("SSVE_MODEL_PATHS_YAML") or (Path.home() / "AppData/Roaming/Comfy Desktop/instance-model-paths/inst-1795421402438.yaml"))
+SHARED_INPUT = _env_path("SSVE_SHARED_INPUT", r"D:\Comfy-Desktop\ComfyUI-Shared\input")
+SHARED_OUTPUT = _env_path("SSVE_SHARED_OUTPUT", r"D:\Comfy-Desktop\ComfyUI-Shared\output")
 
 DRAFTS = ROOT / "GeneratedVideos" / "Drafts"
 FINAL = ROOT / "GeneratedVideos" / "Final"
@@ -39,7 +46,7 @@ PROMPTS = ROOT / "Prompts"
 LOGS = ROOT / "Reports" / "Generation_Logs"
 STATIC = Path(__file__).parent / "static"
 
-for d in (DRAFTS, FINAL, FAILED, PROMPTS, LOGS):
+for d in (DRAFTS, FINAL, FAILED, PROMPTS, LOGS, ROOT / "Temp"):
     d.mkdir(parents=True, exist_ok=True)
 
 # Verified settings from Workflows\Wan22_5B_First_Test.json (validated 2026-11-23)
