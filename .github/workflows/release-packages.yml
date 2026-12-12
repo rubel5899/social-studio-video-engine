@@ -1,0 +1,149 @@
+name: Release packages (desktop)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version label (for artifact names)'
+        required: true
+        default: '1.0.0'
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyinstaller==6.22.3 aiohttp
+      - name: Build executor (Windows)
+        run: >
+          pyinstaller --onefile --clean --collect-all aiohttp
+          --add-data "VideoEngine/static;static"
+          --name Social-Studio-Video-Engine
+          VideoEngine/engine_server.py
+      - name: Smoke test panel (Windows)
+        shell: powershell
+        run: |
+          $env:SSVE_ROOT = "$env:RUNNER_TEMP\ve-root"
+          $p = Start-Process -FilePath "dist\Social-Studio-Video-Engine.exe" -PassThru
+          try {
+            $ok = $false
+            for ($i = 0; $i -lt 20; $i++) {
+              Start-Sleep -Seconds 2
+              try { $r = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:8189/' -TimeoutSec 5; if ($r.StatusCode -eq 200) { $ok = $true; break } } catch {}
+            }
+            if (-not $ok) { throw 'Panel did not respond on port 8189' }
+            "Panel smoke test passed"
+          } finally {
+            if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-engine-windows-${{ inputs.version || github.ref_name }}
+          path: dist/Social-Studio-Video-Engine.exe
+
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyinstaller==6.22.3 aiohttp
+      - name: Build executor (macOS)
+        run: >
+          pyinstaller --onefile --clean --collect-all aiohttp
+          --add-data "VideoEngine/static:static"
+          --name Social-Studio-Video-Engine
+          VideoEngine/engine_server.py
+      - name: Smoke test panel (macOS)
+        run: |
+          export SSVE_ROOT="$RUNNER_TEMP/ve-root"
+          ./dist/Social-Studio-Video-Engine &
+          PID=$!
+          trap "kill $PID 2>/dev/null || true" EXIT
+          OK=0
+          for i in $(seq 1 20); do
+            sleep 2
+            if curl -sf http://127.0.0.1:8189/ -o /dev/null; then OK=1; break; fi
+          done
+          if [ "$OK" != "1" ]; then echo "Panel did not respond on port 8189"; exit 1; fi
+          echo "Panel smoke test passed"
+      - name: Package macOS zip
+        run: |
+          cd dist
+          zip -q Social-Studio-Video-Engine-macos-arm64.zip Social-Studio-Video-Engine
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-engine-macos-${{ inputs.version || github.ref_name }}
+          path: dist/Social-Studio-Video-Engine-macos-arm64.zip
+
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyinstaller==6.22.3 aiohttp
+      - name: Build executor (Linux)
+        run: >
+          pyinstaller --onefile --clean --collect-all aiohttp
+          --add-data "VideoEngine/static:static"
+          --name Social-Studio-Video-Engine
+          VideoEngine/engine_server.py
+      - name: Smoke test panel (Linux)
+        run: |
+          export SSVE_ROOT="$RUNNER_TEMP/ve-root"
+          ./dist/Social-Studio-Video-Engine &
+          PID=$!
+          trap "kill $PID 2>/dev/null || true" EXIT
+          OK=0
+          for i in $(seq 1 20); do
+            sleep 2
+            if curl -sf http://127.0.0.1:8189/ -o /dev/null; then OK=1; break; fi
+          done
+          if [ "$OK" != "1" ]; then echo "Panel did not respond on port 8189"; exit 1; fi
+          echo "Panel smoke test passed"
+      - name: Package Linux tarball
+        run: |
+          cd dist
+          tar -czf Social-Studio-Video-Engine-linux-x86_64.tar.gz Social-Studio-Video-Engine
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-engine-linux-${{ inputs.version || github.ref_name }}
+          path: dist/Social-Studio-Video-Engine-linux-x86_64.tar.gz
+
+  checksums:
+    needs: [build-windows, build-macos, build-linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Write SHA256SUMS.txt
+        run: |
+          cd artifacts
+          find . -type f | sort | xargs sha256sum > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-engine-checksums-${{ inputs.version || github.ref_name }}
+          path: artifacts/SHA256SUMS.txt
